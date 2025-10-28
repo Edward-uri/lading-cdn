@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploración Espacial - Descubre el Universo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🚀 COSMOS</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#planetas">Planetas</a></li>
+                <li><a href="#exploracion">Exploración</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section con Video -->
+    <section id="inicio" class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline>
+                <source src="videos/space-background.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title">Explora el Infinito</h2>
+            <p class="hero-subtitle">Descubre los misterios del cosmos y viaja a través de las estrellas</p>
+            <a href="#planetas" class="cta-button">Iniciar Viaje</a>
+        </div>
+    </section>
+
+    <!-- Sección de Introducción -->
+    <section class="intro">
+        <div class="container">
+            <h2>El Universo Te Espera</h2>
+            <p>Embárcate en un viaje extraordinario a través del sistema solar y más allá. Descubre planetas fascinantes, lunas misteriosas y los secretos del espacio profundo.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Planetas con Imágenes -->
+    <section id="planetas" class="planetas">
+        <div class="container">
+            <h2 class="section-title">Nuestros Planetas</h2>
+            <div class="planetas-grid">
+                <!-- Planeta 1 -->
+                <div class="planeta-card">
+                    <div class="planeta-image">
+                        <img src="images/planet-volumes-4IrVnSpwk48-unsplash.jpg" alt="Marte - El Planeta Rojo" loading="lazy">
+                    </div>
+                    <div class="planeta-info">
+                        <h3>Marte</h3>
+                        <p class="planeta-subtitle">El Planeta Rojo</p>
+                        <p>Conocido por su color rojizo distintivo, Marte ha fascinado a la humanidad durante siglos. Con cañones más profundos que el Gran Cañón y el volcán más alto del sistema solar.</p>
+                        <ul class="planeta-stats">
+                            <li><strong>Distancia:</strong> 227.9M km</li>
+                            <li><strong>Diámetro:</strong> 6,779 km</li>
+                            <li><strong>Temperatura:</strong> -63°C</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Planeta 2 -->
+                <div class="planeta-card reverse">
+                    <div class="planeta-image">
+                        <img src="images/planet-volumes-awYEQyYdHVE-unsplash.jpg" alt="Júpiter - El Gigante Gaseoso" loading="lazy">
+                    </div>
+                    <div class="planeta-info">
+                        <h3>Júpiter</h3>
+                        <p class="planeta-subtitle">El Gigante Gaseoso</p>
+                        <p>El planeta más grande de nuestro sistema solar, Júpiter es conocido por su Gran Mancha Roja, una tormenta que ha estado activa durante más de 300 años.</p>
+                        <ul class="planeta-stats">
+                            <li><strong>Distancia:</strong> 778.5M km</li>
+                            <li><strong>Diámetro:</strong> 139,820 km</li>
+                            <li><strong>Lunas:</strong> 79 conocidas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Planeta 3 -->
+                <div class="planeta-card">
+                    <div class="planeta-image">
+                        <img src="images/imagen4.jpg" alt="Saturno - El Señor de los Anillos" loading="lazy">
+                    </div>
+                    <div class="planeta-info">
+                        <h3>Saturno</h3>
+                        <p class="planeta-subtitle">El Señor de los Anillos</p>
+                        <p>Famoso por su espectacular sistema de anillos compuestos de hielo y roca, Saturno es uno de los planetas más hermosos del sistema solar.</p>
+                        <ul class="planeta-stats">
+                            <li><strong>Distancia:</strong> 1.4B km</li>
+                            <li><strong>Diámetro:</strong> 116,460 km</li>
+                            <li><strong>Anillos:</strong> 7 principales</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes -->
+    <section class="galeria">
+        <div class="container">
+            <h2 class="section-title">Galería Espacial</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="images/imagen1.jpg" alt="Vista de Marte" loading="lazy">
+                    <div class="galeria-overlay">
+                        <p>Espacio Profundo</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="images/imagen2.jpg" alt="Júpiter en detalle" loading="lazy">
+                    <div class="galeria-overlay">
+                        <p>Galaxia Vía Láctea</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="images/imagen3.jpg" alt="Anillos de Saturno" loading="lazy">
+                    <div class="galeria-overlay">
+                        <p>Espacio más Profundo</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="images/imagen4.jpg" alt="Espacio profundo" loading="lazy">
+                    <div class="galeria-overlay">
+                        <p>Saturna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Video Exploración -->
+    <section id="exploracion" class="exploracion">
+        <div class="container">
+            <h2 class="section-title">Misiones de Exploración</h2>
+            <div class="video-wrapper">
+                <video controls poster="images/imagen2.jpg">
+                    <source src="videos/interestelar.mp4" type="video/mp4">
+                    Tu navegador no soporta videos HTML5.
+                </video>
+            </div>
+            <p class="exploracion-text">Descubre las misiones más emocionantes de exploración espacial que están expandiendo nuestro conocimiento del universo.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contacto" class="cta">
+        <div class="container">
+            <h2>¿Listo para la Aventura?</h2>
+            <p>Únete a nuestra comunidad de exploradores espaciales</p>
+            <form class="cta-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit" class="cta-button">Despegar Ahora</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Exploración Espacial. Todos los derechos reservados.</p>
+            <p>Imágenes y videos servidos vía CDN de Cloudflare</p>
+        </div>
+    </footer>
+</body>
+</html>
